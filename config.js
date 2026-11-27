@@ -38,15 +38,14 @@ const AI_CONFIG = {
 };
 
 // 3. FIREBASE — must be the SAME project as the student game's config.js.
-const firebaseConfig = {
   // TODO 2027: create a NEW Firebase project (e.g. "bst-quiz-2027") and paste its
   // web-app config here. Leave apiKey "" to run in device-only practice mode.
   // Must be IDENTICAL in quiz-game/config.js and quiz-teacher/config.js.
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: "",
-  measurementId: ""
+const firebaseConfig = {
+  apiKey: "AIzaSyA53gbhmGeS5jw2do7P1Wl_IPwGnUxHBUM",
+  authDomain: "bst-quiz-2027.firebaseapp.com",
+  projectId: "bst-quiz-2027",
+  storageBucket: "bst-quiz-2027.firebasestorage.app",
+  messagingSenderId: "1023708789108",
+  appId: "1:1023708789108:web:c3b47521c3a2e1b49ed421"
 };
